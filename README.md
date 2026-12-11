@@ -1,5 +1,14 @@
 # CI/CD for a Microsoft Fabric App
 
+> [!IMPORTANT]
+> **Archived.** This template moved into
+> [pyfabricops-template](https://github.com/alisonpezzott/pyfabricops-template),
+> which deploys a Fabric or Power BI workspace and its Fabric Apps from one
+> repository: Rayfin projects in `apps/<name>/`, or apps deployed from their
+> Git integration definition, which Fabric Apps now have. Its README's
+> "Migrating from an earlier setup" section moves a repository made from this
+> one. What follows is kept as it was.
+
 A template repository that deploys one [Fabric App](https://learn.microsoft.com/fabric/apps/overview)
 to one workspace per environment, with GitHub Actions or Azure Pipelines.
 The developer deploys to dev from their machine; a pull request merged to
